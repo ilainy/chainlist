@@ -10029,7 +10029,14 @@ export const extraRpcs = {
         trackingDetails: privacyStatement.sentio,
       }
     ]
-  }
+  },
+    137: {
+  rpcs: [
+    {
+      url: "https://rpc.satelink.network/rpc/polygon"
+    }
+  ]
+},
 };  
 const allExtraRpcs = mergeDeep(llamaNodesRpcs, extraRpcs);
 
