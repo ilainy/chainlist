@@ -10012,6 +10012,13 @@ export const extraRpcs = {
       },
     ],
   },
+  137: {
+  rpcs: [
+    {
+      url: "https://rpc.satelink.network/rpc/polygon"
+    }
+  ]
+},
   988: {
     rpcs: [
       {
